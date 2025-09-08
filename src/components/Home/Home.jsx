@@ -1,3 +1,4 @@
+// Home.jsx
 import React from 'react'
 import Hero from '../Hero/Hero'
 import Fleet from '../Fleet/Fleet'
@@ -8,11 +9,20 @@ import BookNow from '../BookNow/BookNow'
 const Home = () => {
   return (
     <div>
+        {/*Smooth Scrolling beginnings */}
         <Hero/>
-        <Fleet/>
-        <Pricing/>
-        <Reviews/>
-        <BookNow/>
+        <div id="fleet">
+          <Fleet/>
+        </div>
+        <div id="pricing">
+          <Pricing/>
+        </div>
+        <div id="reviews">
+          <Reviews/>
+        </div>
+        <div id="book-now">
+          <BookNow/>
+        </div>
     </div>
   )
 }
