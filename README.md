@@ -33,7 +33,6 @@ npm run dev
 - REACT IKON
 - DummyJSON
 
-- 
 <img width="1920" height="1080" alt="Home" src="https://github.com/user-attachments/assets/cd5285e4-6ff1-4ebc-8419-fc45cc0bfbe8" />
 <img width="1920" height="1080" alt="Fleet" src="https://github.com/user-attachments/assets/0aaf71d8-7f3b-4cec-bd69-632ab006b03a" />
 <img width="1920" height="1080" alt="Pricing" src="https://github.com/user-attachments/assets/5af9672c-fc23-4e9c-8ed2-4208f4bd7372" />
